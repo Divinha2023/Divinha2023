@@ -1,8 +1,8 @@
 
-# 👋 Olá, me chamo Divanildo Simões!
+# 👋 Olá, me chamo Divanildo 
 
 
-## 🧠 Sobre mim
+## 🧠 Sobre mim:
 
 Sou estudante universitário, apaixonado por desenvolvimento de software e pela criação de soluções modernas, funcionais e bem estruturadas.
 
@@ -14,14 +14,14 @@ Aqui no GitHub compartilho meus projetos universitários, estudos práticos e ex
 
 
 
-## 🎯 Objetivo
+## 🎯 Objetivo:
 
 Busco aplicar meus conhecimentos em projetos desafiadores, desenvolver soluções eficientes e continuar evoluindo como desenvolvedor de software.
 
 Meu objetivo é aprimorar minhas habilidades técnicas, ganhar experiência prática com tecnologias modernas e contribuir em projetos que envolvam desenvolvimento backend, frontend, arquitetura de sistemas, bancos de dados e integrações inovadoras com inteligência artificial.
 
 
-## 📫 Contatos
+## 📫 Contatos:
 
 * 📧 **E-mail:** Divanildosilva0@gmail.com
 * 💼 **LinkedIn:** https://www.linkedin.com/in/divanildosimoes/
