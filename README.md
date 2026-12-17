@@ -6,7 +6,7 @@
 
 Sou estudante universitário, apaixonado por desenvolvimento de software e pela criação de soluções modernas, funcionais e bem estruturadas.
 
-Atualmente, venho me aprofundando no desenvolvimento de aplicações. Também tenho buscado evoluir constantemente no ecossistema Java, especialmente com Spring Boot, APIs REST e boas práticas de desenvolvimento.
+Atualmente, venho me aprofundando no desenvolvimento de aplicações. Também tenho buscado evoluir constantemente no ecossistema Java, especialmente com Spring Boot e APIs REST.
 
 Além da parte técnica, tenho grande interesse por interfaces modernas, experiências intuitivas e identidades visuais marcantes e layouts bem organizados.
 
