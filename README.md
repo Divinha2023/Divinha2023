@@ -1,5 +1,5 @@
 
-# Olá, me chamo Divanildo.
+# Olá, me chamo Divanildo
 
 
 ## Sobre mim:
